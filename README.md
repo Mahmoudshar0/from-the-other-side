@@ -22,7 +22,7 @@ A web application for sharing and viewing supernatural sightings and experiences
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/from-the-other-side.git
+git clone https://github.com/Mahmoudshar0/from-the-other-side.git
 ```
 
 2. Navigate to project directory:
